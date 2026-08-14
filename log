@@ -35,3 +35,14 @@ Fri Aug 14 10:06:42 PM UTC 2026:
  1 file changed, 2 insertions(+), 2 deletions(-)
  tests:  0|0
 ab6c47c
+Fri Aug 14 10:21:02 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:95:15: error: unused variable ‘guardo’ [-Werror=unused-variable]
+   95 |          int *guardo = popCurrent(L);
+      |               ^~~~~~
+cc1: all warnings being treated as errors
+fa208ab
