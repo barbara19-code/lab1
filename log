@@ -93,3 +93,14 @@ Fri Aug 14 10:56:21 PM UTC 2026:
  tests:  4|1
 total_score: 50/70
 db0f0b5
+Fri Aug 14 11:10:56 PM UTC 2026: 
+ exercises.c | 45 +++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 45 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:163:46: error: ‘pila’ undeclared (first use in this function)
+  163 |             while((punteroTope = (char*) pop(pila)) != NULL){
+      |                                              ^~~~
+exercises.c:163:46: note: each undeclared identifier is reported only once for each function it appears in
+a2287d5

@@ -135,6 +135,51 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 */
 
 int parentesisBalanceados(char *cadena) {
-   return 0;
+   if(cadena == NULL)return 0;
+   
+   Stack *pilaVacia = create_stack();
+   if(pilaVacia == NULL) return 0;
+
+   for(int i = 0; cadena[i] != '\0';i++){
+      char c = cadena[i];
+
+      if(c == '(' || c == '[' || c == '{'){
+         char *punteroCar = (char*) malloc(sizeof(char));
+
+         if(punteroCar == NULL)return 0;
+
+         *punteroCar = c;
+         push(pilaVacia, punteroCar);
+      }
+      else if(c == ')' || c == ']' || c == '}'){
+         char *punteroTope = (char*) malloc(sizeof(char));
+
+         if(punteroTope == NULL)return 0;
+
+         char apertura = *punteroTope;
+         free(punteroTope);
+
+         if((c == ')' && apertura != '(') || (c == ']' && apertura != '[') || (c == '}' && apertura != '{')){
+            while((punteroTope = (char*) pop(pila)) != NULL){
+               free(punteroTope);
+            }
+            return 0;
+         }  
+      }  
+   }
+
+   char *punteroTope = (char*) pop(pilaVacia);
+
+   if(punteroTope == NULL){
+      return 1;
+   }else{
+      free(punteroTope);
+
+      while((punteroTope = (char*) pop(pilaVacia)) != NULL){
+         free(punteroTope);
+      }
+      return 0;
+   }
+   
 }
 
