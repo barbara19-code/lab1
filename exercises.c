@@ -152,7 +152,7 @@ int parentesisBalanceados(char *cadena) {
          push(pilaVacia, punteroCar);
       }
       else if(c == ')' || c == ']' || c == '}'){
-         char *punteroTope = (char*) malloc(sizeof(char));
+         char *punteroTope = (char*) pop(pilaVacia);
 
          if(punteroTope == NULL)return 0;
 
