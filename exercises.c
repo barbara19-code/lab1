@@ -121,7 +121,7 @@ void copia_pila(Stack* P1, Stack* P2) {
    while(dato != NULL){
       dato = pop(PunteroAuxiliar);
       push(P2, dato);
-      push(P1, dato)
+      push(P1, dato);
    }
    
 }
