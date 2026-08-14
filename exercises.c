@@ -90,7 +90,7 @@ void eliminaElementos(List*L, int elem){
 
    int *dato = first(L);
 
-   while(L != NULL){
+   while(dato != NULL){
       if(elem == *dato){
          dato = popCurrent(L);
          free(dato);
