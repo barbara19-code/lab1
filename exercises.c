@@ -43,6 +43,18 @@ Al finalizar retorna la lista creada.
 
 List* crea_lista() {
    List* L = create_list();
+
+   if(L == NULL) return NULL;
+   
+   for(int i = 1; i <= 10; i++){
+      int* numero;
+      numero = (int*) malloc(sizeof(int));
+
+      if(numero != NULL){
+         *numero = i;
+         pushBack(L,numero);
+      }      
+   }
    return L;
 }
 
