@@ -92,7 +92,7 @@ void eliminaElementos(List*L, int elem){
 
    while(dato != NULL){
       if(elem == *dato){
-         int* guardar = popCurrent(L);
+         int* guardar = popCurrent(L); //se hace otro puntero auxiliar para no contaminar el puntero de                                          recorrido "dato"
          free(guardar);
       }
       dato = next(L);
@@ -107,6 +107,23 @@ Puedes usar una pila auxiliar.
 */
 
 void copia_pila(Stack* P1, Stack* P2) {
+   if(P1 == NULL || P2 == NULL)return;
+
+   Stack *PunteroAuxiliar = create_stack();
+   
+   void *dato;
+
+   while(dato != NULL){
+      dato = pop(P1);              //elimina primero elemento
+      push(PunteroAuxiliar, dato); //inserta nuevo elemento a la pila nueva(la auxiliar)
+   }
+   
+   while(dato != NULL){
+      dato = pop(PunteroAuxiliar);
+      push(P2, dato);
+      push(P1, dato)
+   }
+   
 }
 
 /*

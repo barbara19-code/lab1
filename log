@@ -68,3 +68,16 @@ Fri Aug 14 10:30:13 PM UTC 2026:
  tests:  3|2
 total_score: 40/70
 4f41a61
+Fri Aug 14 10:48:51 PM UTC 2026: 
+ exercises.c | 19 ++++++++++++++++++-
+ 1 file changed, 18 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:124:21: error: expected ‘;’ before ‘}’ token
+  124 |       push(P1, dato)
+      |                     ^
+      |                     ;
+  125 |    }
+      |    ~                 
+98639ec
