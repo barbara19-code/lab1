@@ -160,7 +160,7 @@ int parentesisBalanceados(char *cadena) {
          free(punteroTope);
 
          if((c == ')' && apertura != '(') || (c == ']' && apertura != '[') || (c == '}' && apertura != '{')){
-            while((punteroTope = (char*) pop(pila)) != NULL){
+            while((punteroTope = (char*) pop(pilaVacia)) != NULL){
                free(punteroTope);
             }
             return 0;
