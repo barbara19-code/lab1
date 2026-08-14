@@ -14,3 +14,19 @@ Fri Aug 14 02:13:42 AM UTC 2026:
  tests:  2|3
 total_score: 20/70
 56b7298
+Fri Aug 14 09:54:33 PM UTC 2026: 
+ exercises.c | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:95:21: error: passing argument 1 of ‘popCurrent’ makes pointer from integer without a cast [-Wint-conversion]
+   95 |          popCurrent(elem);
+      |                     ^~~~
+      |                     |
+      |                     int
+In file included from exercises.c:6:
+arraylist.h:32:24: note: expected ‘List *’ but argument is of type ‘int’
+   32 | void *popCurrent(List *L);
+      |                  ~~~~~~^
+f3a4348

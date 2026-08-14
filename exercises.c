@@ -86,7 +86,16 @@ posiciona en el elemento anterior.
 */
 
 void eliminaElementos(List*L, int elem){
+   if(L == NULL)return;
 
+   int *dato = first(L);
+   
+   while(L != NULL){
+      if(elem == *dato){
+         popCurrent(elem);
+      }
+   }
+   dato = next(L);
 }
 
 /*
