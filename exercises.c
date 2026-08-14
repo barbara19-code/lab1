@@ -92,10 +92,10 @@ void eliminaElementos(List*L, int elem){
    
    while(L != NULL){
       if(elem == *dato){
-         popCurrent(elem);
+         popCurrent(L);
       }
+      dato = next(L);
    }
-   dato = next(L);
 }
 
 /*
