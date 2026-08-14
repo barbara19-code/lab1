@@ -111,17 +111,18 @@ void copia_pila(Stack* P1, Stack* P2) {
 
    Stack *PunteroAuxiliar = create_stack();
    
-   void *dato;
+   void *dato = pop(P1);
 
-   while(dato != NULL){
-      dato = pop(P1);              //elimina primero elemento
+   while(dato != NULL){            
       push(PunteroAuxiliar, dato); //inserta nuevo elemento a la pila nueva(la auxiliar)
+      dato = pop(P1);              //elimina primero elemento
    }
-   
+
+   dato = pop(PunteroAuxiliar);
    while(dato != NULL){
-      dato = pop(PunteroAuxiliar);
       push(P2, dato);
       push(P1, dato);
+      dato = pop(PunteroAuxiliar);
    }
    
 }
